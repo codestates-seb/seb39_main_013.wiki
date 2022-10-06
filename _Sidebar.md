@@ -2,5 +2,5 @@
 
 ### Team Rules
 * [Commit Rule](https://github.com/codestates-seb/seb39_main_013.wiki.git)
-* [Project Rule]()
+* [Project Rule](https://github.com/codestates-seb/seb39_main_013.wiki.git)
 
