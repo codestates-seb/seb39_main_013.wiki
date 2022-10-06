@@ -3,6 +3,7 @@
 
 ### Software Requirements
 * [Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/Requirements)
+* [Design & Prototype](https://github.com/codestates-seb/seb39_main_013/wiki/Design-&-Prototype)
 * [API Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/API-Requirements)
 * [ERD](https://github.com/codestates-seb/seb39_main_013/wiki/ERD)
 
