@@ -1,4 +1,4 @@
-# Design 및 Protorype
+# Design 및 Prototype
 
 ## Link
 https://www.figma.com/file/IazAP6lKXspgvvtNtoFmI0/MainProject?node-id=0%3A1
