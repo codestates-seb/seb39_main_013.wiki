@@ -1,4 +1,5 @@
 ### State Mall
+* [HOME](https://github.com/codestates-seb/seb39_main_013/wiki)
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013/wiki/Our-Team)
