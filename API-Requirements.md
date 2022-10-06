@@ -1,4 +1,4 @@
-# 프로젝트 요구사항
+# API 명세서
 
 ## Link
 https://docs.google.com/spreadsheets/d/1_s9dra19ESuibEWHB6f8qIJW8MWvIQy4Cfilsjv7cu0/edit?usp=sharing
