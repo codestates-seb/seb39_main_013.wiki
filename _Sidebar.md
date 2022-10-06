@@ -2,6 +2,6 @@
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013.wiki.git)
-* [Commit Rule](https://github.com/codestates-seb/seb39_main_013.wiki.git)
+* [Commit Rule](https://github.com/codestates-seb/seb39_main_013/wiki/Commit-Rule)
 * [Project Rule](https://github.com/codestates-seb/seb39_main_013.wiki.git)
 
