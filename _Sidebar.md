@@ -2,7 +2,7 @@
 * [HOME](https://github.com/codestates-seb/seb39_main_013/wiki)
 
 ### Software Requirements
-
+* [Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/Requirements)
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013/wiki/Our-Team)
