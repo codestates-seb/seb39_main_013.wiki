@@ -4,6 +4,7 @@
 ### Software Requirements
 * [Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/Requirements)
 * [API Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/API-Requirements)
+* [ERD](https://github.com/codestates-seb/seb39_main_013/wiki/ERD)
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013/wiki/Our-Team)
