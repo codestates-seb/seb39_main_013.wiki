@@ -7,6 +7,7 @@
 * [API Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/API-Requirements)
 * [ERD](https://github.com/codestates-seb/seb39_main_013/wiki/ERD)
 * [Gantt Chart](https://github.com/codestates-seb/seb39_main_013/wiki/Gantt-Chart)
+* [Log Management](https://github.com/codestates-seb/seb39_main_013/wiki/Log-Management)
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013/wiki/Our-Team)
