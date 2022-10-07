@@ -6,6 +6,7 @@
 * [Design & Prototype](https://github.com/codestates-seb/seb39_main_013/wiki/Design-&-Prototype)
 * [API Requirements](https://github.com/codestates-seb/seb39_main_013/wiki/API-Requirements)
 * [ERD](https://github.com/codestates-seb/seb39_main_013/wiki/ERD)
+* [Gantt Chart](https://github.com/codestates-seb/seb39_main_013/wiki/Gantt-Chart)
 
 ### Team Rules
 * [Our TEAM](https://github.com/codestates-seb/seb39_main_013/wiki/Our-Team)
